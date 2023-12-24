@@ -1,12 +1,4 @@
-# Syllabus Version Control Application
+ ## Welcome to Team 3's repository wiki page!
 
-**What is Syllabus Version Control Application?**
-
-An desktop application that allows universities to swiftly and easily track versions of their curricula, enabling them to make changes efficiently. This application provides a user-friendly interface for monitoring and implementing modifications to academic programs.
-
-
-
-### **How to use?**
-
-1-) 
+_We will introduce our program 'Syllabus-Version Control System' and how to make use of it._
 
