@@ -1,5 +1,7 @@
 # How to install 
 
+0. Download from [here](https://github.com/mdenizozkahraman/SE302-Project_SyllabusVersionControlSystem/releases/tag/Release)
+
 1. **Once you double click on the set-up file, it will install the software along with its documentation to the user's system.**
 
 2. **It does not require you to download any additional software, the program is set to run on a computer with only JRE installed.**
